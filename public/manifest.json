@@ -1,0 +1,16 @@
+{
+  "name": "Noa's Study Portal",
+  "short_name": "Study Portal",
+  "description": "All study apps in one place",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0f0f23",
+  "background_color": "#0f0f23",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
